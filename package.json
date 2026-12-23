@@ -1,0 +1,12 @@
+{
+  "name": "yarn-plugin-vendor",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/vendor.test.mjs"
+  },
+  "packageManager": "yarn@4.19.0",
+  "devDependencies": {
+    "tar": "^8"
+  }
+}
